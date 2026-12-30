@@ -1,0 +1,1 @@
+Reads stale worktree thresholds from a TOML config file and prints key=value cleanup status lines with ANSI colors disabled by default.
